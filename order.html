@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8" />
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0" />
+
+    <title>
+        Order Online | Glori Foods
+    </title>
+
+    <link rel="stylesheet"
+          href="styles.css" />
+
+</head>
+
+<body>
+
+    <!-- TOPBAR -->
+    <div class="topbar">
+
+        <div class="container">
+
+            <span>
+             The Taste You Can Trust
+            </span>
+
+            <span>
+                ☎ Call/WhatsApp: +233 24 994 0337 | Open Daily
+            </span>
+
+        </div>
+
+    </div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+
+        <div class="container nav-wrap">
+
+            <a class="brand"
+               href="index.html">
+
+                <img src="images/logo.jpeg"
+                     alt="Glori Foods logo" />
+
+                <span>
+                    Glori Foods
+                </span>
+
+            </a>
+
+            <button class="menu-toggle">
+                ☰
+            </button>
+
+            <div class="nav-links">
+
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="menu.html">Menu</a>
+                <a href="order.html">Order Online</a>
+                <a href="catering.html">Catering</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="contact.html">Contact</a>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+
+        <div class="container">
+
+            <h1>
+                Order Online
+            </h1>
+
+            <p>
+                Place your order for pickup or delivery.
+                Glori Foods will confirm your order shortly.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- ORDER SECTION -->
+    <section class="section section-light">
+
+        <div class="container two-col">
+
+            <!-- ORDER INFO -->
+            <div class="order-box">
+
+                <h2>
+                    How Ordering Works
+                </h2>
+
+                <br />
+
+                <p>
+                    1. Select your preferred meal.
+                </p>
+
+                <p>
+                    2. Add quantity and delivery details.
+                </p>
+
+                <p>
+                    3. Choose pickup or delivery.
+                </p>
+
+                <p>
+                    4. Submit your order and wait for confirmation.
+                </p>
+
+                <br />
+
+                <p>
+                    <strong>
+                        Payment Options:
+                    </strong>
+
+                    Mobile Money, Cash on Delivery,
+                    or Pay on Pickup.
+                </p>
+
+            </div>
+
+            <!-- ORDER FORM -->
+            <form id="orderForm"
+                  class="form-box">
+
+                <h2>
+                    Order Form
+                </h2>
+
+                <div class="message"></div>
+
+                <!-- NAME & PHONE -->
+                <div class="form-row">
+
+                    <input name="name"
+                           placeholder="Full Name"
+                           required />
+
+                    <input name="phone"
+                           placeholder="Phone / WhatsApp"
+                           required />
+
+                </div>
+
+                <!-- MEAL & QUANTITY -->
+            <!-- MEAL & QUANTITY -->
+<div class="form-row">
+
+    <select name="meal"
+            required>
+
+        <option value="">
+            Select Meal
+        </option>
+
+        <!-- STARTERS -->
+        <option>Beef spring rolls</option>
+        <option>Vegetable spring rolls</option>
+        <option>Chicken spring rolls</option>
+
+        <!-- SANDWICH -->
+        <option>Tuna sandwich</option>
+        <option>Beef burger only</option>
+        <option>Beef burger with chips</option>
+        <option>Chicken burger with chips</option>
+        <option>Egg burger</option>
+        <option>Club sandwich</option>
+        <option>Full chicken</option>
+        <option>Fully loaded basket</option>
+
+        <!-- SALAD -->
+        <option>Ghanaian salad</option>
+        <option>Chef's special salad</option>
+        <option>Green salad</option>
+        <option>Tuna salad</option>
+        <option>Chicken caesar salad</option>
+        <option>Egg salad</option>
+
+        <!-- SHAWARMA -->
+        <option>Beef shawarma</option>
+        <option>Chicken shawarma</option>
+        <option>Mixed shawarma</option>
+        <option>Chef's special shawarma</option>
+        <option>Spicy chicken wings</option>
+        <option>Chicken wrap</option>
+        <option>Beef wrap</option>
+        <option>Chicken fingers</option>
+        <option>Chicken skewers</option>
+        <option>Beef skewers</option>
+        <option>Loaded fries</option>
+
+        <!-- NOODLES -->
+        <option>Vegetable noodles</option>
+        <option>Beef noodles</option>
+        <option>Tuna noodles</option>
+        <option>Chicken noodles</option>
+        <option>Assorted noodles</option>
+        <option>Glori foods special noodles</option>
+
+        <!-- LUNCH -->
+        <option>Jollof and chicken</option>
+        <option>Goat Jollof</option>
+        <option>Jollof with fish</option>
+        <option>Glori special Jollof</option>
+        <option>Beef Jollof</option>
+        <option>Chicken Jollof</option>
+        <option>Fried rice with grilled chicken</option>
+        <option>Glori special fried rice</option>
+        <option>Assorted fried rice</option>
+        <option>Egg fried rice</option>
+        <option>Goat fried rice</option>
+        <option>Braised rice with egg, sardine & sausage</option>
+        <option>Plain rice with chicken</option>
+        <option>French fries with chicken wings</option>
+        <option>Yam chips with chicken wings</option>
+        <option>Red red with plantain & egg</option>
+
+        <!-- LOCAL -->
+        <option>Banku & Tilapia</option>
+        <option>Fufu & ebunu ebunu</option>
+        <option>Fufu & goat light soup</option>
+        <option>Fufu & groundnut soup</option>
+        <option>Omo Tuo & groundnut soup</option>
+        <option>Fresh tilapia soup</option>
+        <option>Banku & okra stew</option>
+        <option>Rice & beans stew</option>
+        <option>Waakye</option>
+        <option>Boiled yam / Plantain with Palava Sauce</option>
+        <option>Yam / Plantain with garden egg stew</option>
+        <option>Yam with egg stew</option>
+
+        <!-- CUSTOM -->
+        <option>Custom Order</option>
+
+    </select>
+
+    <input name="quantity"
+           type="number"
+           placeholder="Quantity"
+           min="1"
+           required />
+
+</div>
+  
+
+                <!-- DELIVERY OPTION -->
+                <select name="deliveryType"
+                        required>
+
+                    <option value="">
+                        Pickup or Delivery?
+                    </option>
+
+                    <option>
+                        Delivery
+                    </option>
+
+                    <option>
+                        Pickup
+                    </option>
+
+                </select>
+
+                <!-- ADDRESS -->
+                <textarea name="address"
+                          placeholder="Delivery address or special instructions">
+                </textarea>
+
+                <!-- SUBMIT BUTTON -->
+                <button class="btn btn-red"
+                        type="submit">
+
+                    Submit Order
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+   <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="container footer-grid">
+
+            <div>
+
+                <img class="footer-logo"
+                     src="images/logo.jpeg"
+                     alt="Glori Foods logo" />
+
+                <h3>
+                    Glori Foods
+                </h3>
+
+                <p>
+              
+
+            </div>
+
+            <div class="social-links">
+                <h4>Follow Us</h4>
+
+    <a href="https://wa.me/233249940337"
+       target="_blank"
+       class="social whatsapp">
+
+        <span>📱</span>
+        WhatsApp
+
+    </a>
+
+    <a href="https://www.instagram.com/glori.foods/"
+       target="_blank"
+       class="social instagram">
+
+        <span>📸</span>
+        Instagram
+
+    </a>
+
+    <a href="https://www.facebook.com/people/Glori-Foods/100088851146277/"
+       target="_blank"
+       class="social facebook">
+
+        <span>📘</span>
+        Facebook
+
+    </a>
+
+</div>
+
+            <div>
+
+                <h4>Quick Links</h4>
+
+                <a href="menu.html">Menu</a>
+                <a href="order.html">Order Online</a>
+                <a href="catering.html">Catering</a>
+                <a href="gallery.html">Gallery</a>
+
+            </div>
+
+            <div>
+
+                <h4>Food Categories</h4>
+
+                <a>Local Dishes</a>
+                <a>Continental Meals</a>
+                <a>Rice Dishes</a>
+                <a>Drinks</a>
+
+            </div>
+
+            <div>
+
+                <h4>Ogbojo Opposite ARS Church
+GD-107-2158
+Accra-Ghana</h4>
+
+                <p>Ghana</p>
+                <p>+233 24 994 0337</p>
+                <p>glorifoodsstar@gmail.com</p>
+
+            </div>
+
+        </div>
+
+           <div class="container copyright">
+    © 2026 
+    <a href="https://www.instagram.com/ddts__tech_solutions//"
+       target="_blank">
+       Ddt's Tech Solutions
+    </a>.
+    All rights reserved.
+</div>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
